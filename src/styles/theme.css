@@ -1,0 +1,7 @@
+/* CUE MASTER 3D – central brand theme. Change brand colors/fonts here only. */
+:root{
+  --midnight:#101318;--gold:#D5A84B;--billiard-green:#145A3A;--ivory:#F4F4F0;--grey:#858B95;
+  --gold-light:#F0CF85;--gold-dark:#A9812F;--surface:#171c23;--surface-2:#1e242c;--line-soft:#2a313b;
+  --font-head:Rajdhani,Sora,'Kantumruy Pro',system-ui,sans-serif;--font-ui:Inter,'Kantumruy Pro',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--font-num:Orbitron,'Kantumruy Pro',sans-serif;
+  --radius:12px;--shadow:0 18px 44px #000a;--ease:.22s ease;
+}
